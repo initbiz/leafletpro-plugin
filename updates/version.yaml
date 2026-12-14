@@ -47,4 +47,6 @@
     - "Update gitlab-ci"
     - "Fix static analysis errors"
 1.7.7:
+    - "Fix the single marker map without its marker"
+1.7.8:
     - "Remove October.Drivers dependency"
