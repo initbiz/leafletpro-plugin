@@ -50,3 +50,4 @@
     - "Fix the single marker map without its marker"
 1.7.8:
     - "Remove October.Drivers dependency"
+    - "Allow composer/installers 2"
